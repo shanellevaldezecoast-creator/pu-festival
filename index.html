@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PU Festival & Student Day</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Floating guitar animation */
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-15px) rotate(3deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Fade-in animation */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    /* Glowing lights */
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88; }
+      50% { box-shadow: 0 0 20px #aaffaa, 0 0 30px #00ff88; }
+    }
+
+    .glow {
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-green-200 to-green-500 text-gray-900 font-sans overflow-x-hidden">
+
+  <!-- Hero Section -->
+  <section class="relative h-[90vh] flex items-center justify-center text-center bg-cover bg-center" 
+    style="background-image: url('https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=1400&q=80');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+    <!-- Floating Guitar Icon -->
+    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png" 
+         alt="Guitar" class="absolute top-10 left-10 w-16 opacity-80 float">
+
+    <div class="relative z-10 text-white px-4 fade-in">
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-4 drop-shadow-lg glow">
+        🎸 PU Festival & Student Day 🌿
+      </h1>
+      <p class="text-lg md:text-xl mb-6">Where Rockstars Meet Nature — Celebrate, Perform, and Unite!</p>
+      <a href="#video" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold transition transform hover:scale-110">Watch Highlights</a>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section id="video" class="py-16 bg-white text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6 text-green-700">Event Highlights</h2>
+    <div class="max-w-4xl mx-auto">
+      <video controls autoplay muted loop class="w-full h-98 rounded-1xl shadow-lg glow">
+        <source src="video/pu-festival-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="py-16 bg-green-100 fade-in">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10 text-green-800">Festival Moments</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <img src="images/image1.jpg" alt="Band performing" class="rounded-2xl shadow-md hover:scale-105 transition">
+        <img src="images/image2.jpg" alt="Main Guest" class="rounded-2xl shadow-md hover:scale-105 transition">
+        <img src="images/image3.jpg" alt="PU setup" class="rounded-2xl shadow-md hover:scale-105 transition">
+        <img src="images/image4.jpg" alt="Music stage" class="rounded-2xl shadow-md hover:scale-105 transition">
+        <img src="images/image5.jpg" alt="Outdoor crowd" class="rounded-2xl shadow-md hover:scale-105 transition">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-16 bg-green-800 text-white text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6">About PU Festival</h2>
+    <p class="max-w-3xl mx-auto text-lg mb-8">
+      The PU Festival & Student Day is a celebration of creativity, friendship, and music. — brings the wild spirit of rock 
+      together with the calm beauty of nature. Experience live performances, green exhibits, art shows, and more!
+    </p>
+    <p class="text-md">📅 Date: October 30, 2025 | 📍 Venue: PU Urdaneta </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6 text-center fade-in">
+    <p>&copy; 2025 PU Festival. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
